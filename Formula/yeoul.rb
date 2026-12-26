@@ -1,27 +1,27 @@
 class Yeoul < Formula
   desc "Local-first temporal graph memory engine"
   homepage "https://github.com/mrchypark/yeoul"
-  version "0.20.0"
+  version "0.21.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mrchypark/yeoul/releases/download/v0.20.0/yeoul_0.20.0_darwin_arm64.tar.gz"
-      sha256 "67474ac5eb7f63a09bbb4e0fa30dfc1ec4bc680f80c8ba8ef6ccaa4ffe176dc7"
+      url "https://github.com/mrchypark/yeoul/releases/download/v0.21.0/yeoul_0.21.0_darwin_arm64.tar.gz"
+      sha256 "6a6fe04e8a3453402adda7c0b25f831fa1e05c0633f998acd8d0e3d71ec376c8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mrchypark/yeoul/releases/download/v0.20.0/yeoul_0.20.0_darwin_amd64.tar.gz"
-      sha256 "99aa8e66989ae235778db39c1c25a11b68302066a1799d4a4ade8bef230d512f"
+      url "https://github.com/mrchypark/yeoul/releases/download/v0.21.0/yeoul_0.21.0_darwin_amd64.tar.gz"
+      sha256 "64c3707c0f3505c5a10b2ed1ed0300f730bb2f7a4579422778b5e81658f17836"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mrchypark/yeoul/releases/download/v0.20.0/yeoul_0.20.0_linux_arm64.tar.gz"
-      sha256 "9e0faff2ee4f1455290bfa4193cfc7feaa799f19c33f3bff6c6a94fdde746d77"
+      url "https://github.com/mrchypark/yeoul/releases/download/v0.21.0/yeoul_0.21.0_linux_arm64.tar.gz"
+      sha256 "f03746849b0b26d43047fd9e4b2b1f72c4d5037d103a22f66cc80e72aff269d3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mrchypark/yeoul/releases/download/v0.20.0/yeoul_0.20.0_linux_amd64.tar.gz"
-      sha256 "40d3e80e73a1fe9692398acb1dc04f92cea989c978e1a55ddf2776e52bca160a"
+      url "https://github.com/mrchypark/yeoul/releases/download/v0.21.0/yeoul_0.21.0_linux_amd64.tar.gz"
+      sha256 "cc027b8a474da98ea10c3eaf3cab91f658898403c3a1f314a6c4607322b3f2f2"
     end
   end
 
